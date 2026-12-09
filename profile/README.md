@@ -1,0 +1,78 @@
+# Computer Science Practice
+
+Material de refuerzo para el Grado en Ingeniería Informática: temario, conceptos, resúmenes y
+ejercicios interactivos que se corrigen al momento. Sigue los planes de estudio de las universidades
+españolas. En español y en inglés.
+
+**Web:** https://computer-science-practice.github.io
+
+🇪🇸 Español · 🇬🇧 [English](#english)
+
+## Asignaturas
+
+| Asignatura | Estado | Repositorio |
+|---|---|---|
+| [Lógica](https://computer-science-practice.github.io/logica/) | Completa: 11 temas con teoría, ejercicios y examen de cada tema, y examen final | [logica](https://github.com/computer-science-practice/logica) |
+| [Matemáticas para la Ingeniería](https://computer-science-practice.github.io/matematicas/) | Teoría de los 12 temas; ejercicios en preparación | [matematicas](https://github.com/computer-science-practice/matematicas) |
+
+Cuando una asignatura está completa, cada tema tiene:
+
+- **Temario** con ejemplos propios y fichas de cada concepto.
+- **Resumen** para repasar.
+- **Ejercicios** de varios niveles, con pistas, corrección al momento y explicación de la solución.
+- **Examen** del tema y, al final de la asignatura, un examen con los temas que elijas.
+
+## Cómo está organizado
+
+- Cada asignatura vive en su propio repositorio y se publica sola en GitHub Pages.
+- [computer-science-practice.github.io](https://github.com/computer-science-practice/computer-science-practice.github.io) es la portada: lista las asignaturas publicadas.
+- [toolkit](https://github.com/computer-science-practice/toolkit) es la base común: encabezado, componentes de conceptos y ejercicios, configuración y comprobaciones automáticas antes de publicar.
+
+## Licencia
+
+El contenido se publica con [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es):
+puedes compartirlo y adaptarlo citando a Computer Science Practice, sin fines comerciales y con la
+misma licencia. El código, con la licencia MIT.
+
+## Colaborar
+
+¿Quieres colaborar con temario, ejercicios, traducción o código? Escríbenos desde el
+[equipo del proyecto](https://computer-science-practice.github.io/#equipo).
+
+---
+
+## English
+
+Study material for Computer Science degree students: notes, concepts, summaries and interactive
+exercises that are checked instantly. It follows the curricula of Spanish universities. In Spanish and
+English.
+
+**Website:** https://computer-science-practice.github.io/en/
+
+### Subjects
+
+| Subject | Status | Repository |
+|---|---|---|
+| [Logic](https://computer-science-practice.github.io/logica/en/) | Complete: 11 topics with notes, exercises and an exam for each topic, plus a final exam | [logica](https://github.com/computer-science-practice/logica) |
+| [Mathematics for Engineering](https://computer-science-practice.github.io/matematicas/en/) | Notes for all 12 topics; exercises in progress | [matematicas](https://github.com/computer-science-practice/matematicas) |
+
+When a subject is complete, each topic has notes with original examples and a card for each concept, a summary for revision,
+exercises at several levels with hints, instant checking and explained solutions, and a topic exam.
+Each subject ends with an exam on the topics you choose.
+
+### How it is organised
+
+- Each subject lives in its own repository and is published automatically on GitHub Pages.
+- [computer-science-practice.github.io](https://github.com/computer-science-practice/computer-science-practice.github.io) is the home page: it lists the published subjects.
+- [toolkit](https://github.com/computer-science-practice/toolkit) is the shared base: header, concept and exercise components, configuration and automatic checks before publishing.
+
+### Licence
+
+The content is published under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/):
+you may share and adapt it, crediting Computer Science Practice, for non-commercial purposes and under
+the same licence. The code, under the MIT licence.
+
+### Contributing
+
+Would you like to help with notes, exercises, translation or code? Get in touch through the
+[project team](https://computer-science-practice.github.io/en/#equipo).

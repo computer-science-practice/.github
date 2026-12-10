@@ -13,7 +13,7 @@ españolas. En español y en inglés.
 | Asignatura | Estado | Repositorio |
 |---|---|---|
 | [Lógica](https://computer-science-practice.github.io/logica/) | Completa: 11 temas con teoría, ejercicios y examen de cada tema, y examen final | [logica](https://github.com/computer-science-practice/logica) |
-| [Matemáticas para la Ingeniería](https://computer-science-practice.github.io/matematicas/) | 12 temas con teoría, ejercicios y examen de cada tema; recursos en preparación | [matematicas](https://github.com/computer-science-practice/matematicas) |
+| [Matemáticas para la Ingeniería](https://computer-science-practice.github.io/matematicas/) | Completa: 12 temas con teoría, ejercicios con gráficas y calculadora, examen de cada tema, examen final y recursos | [matematicas](https://github.com/computer-science-practice/matematicas) |
 
 Cuando una asignatura está completa, cada tema tiene:
 
@@ -54,7 +54,7 @@ English.
 | Subject | Status | Repository |
 |---|---|---|
 | [Logic](https://computer-science-practice.github.io/logica/en/) | Complete: 11 topics with notes, exercises and an exam for each topic, plus a final exam | [logica](https://github.com/computer-science-practice/logica) |
-| [Mathematics for Engineering](https://computer-science-practice.github.io/matematicas/en/) | Notes for all 12 topics; exercises in progress | [matematicas](https://github.com/computer-science-practice/matematicas) |
+| [Mathematics for Engineering](https://computer-science-practice.github.io/matematicas/en/) | Complete: 12 topics with notes, exercises with graphs and a calculator, an exam for each topic, a final exam and resources | [matematicas](https://github.com/computer-science-practice/matematicas) |
 
 When a subject is complete, each topic has notes with original examples and a card for each concept, a summary for revision,
 exercises at several levels with hints, instant checking and explained solutions, and a topic exam.

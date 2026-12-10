@@ -13,7 +13,7 @@ españolas. En español y en inglés.
 | Asignatura | Estado | Repositorio |
 |---|---|---|
 | [Lógica](https://computer-science-practice.github.io/logica/) | Completa: 11 temas con teoría, ejercicios y examen de cada tema, y examen final | [logica](https://github.com/computer-science-practice/logica) |
-| [Matemáticas para la Ingeniería](https://computer-science-practice.github.io/matematicas/) | Teoría de los 12 temas; ejercicios en preparación | [matematicas](https://github.com/computer-science-practice/matematicas) |
+| [Matemáticas para la Ingeniería](https://computer-science-practice.github.io/matematicas/) | 12 temas con teoría, ejercicios y examen de cada tema; recursos en preparación | [matematicas](https://github.com/computer-science-practice/matematicas) |
 
 Cuando una asignatura está completa, cada tema tiene:
 

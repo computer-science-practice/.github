@@ -14,6 +14,7 @@ españolas. En español y en inglés.
 |---|---|---|
 | [Lógica](https://computer-science-practice.github.io/logica/) | Completa: 11 temas con teoría, ejercicios y examen de cada tema, y examen final | [logica](https://github.com/computer-science-practice/logica) |
 | [Matemáticas para la Ingeniería](https://computer-science-practice.github.io/matematicas/) | Completa: 12 temas con teoría, ejercicios con gráficas y calculadora, examen de cada tema, examen final y recursos | [matematicas](https://github.com/computer-science-practice/matematicas) |
+| [Empresas y Organizaciones](https://computer-science-practice.github.io/organizaciones/) | Completa: 13 temas con teoría, ejercicios y examen de cada tema, examen final y recursos | [organizaciones](https://github.com/computer-science-practice/organizaciones) |
 
 Cuando una asignatura está completa, cada tema tiene:
 
@@ -55,6 +56,7 @@ English.
 |---|---|---|
 | [Logic](https://computer-science-practice.github.io/logica/en/) | Complete: 11 topics with notes, exercises and an exam for each topic, plus a final exam | [logica](https://github.com/computer-science-practice/logica) |
 | [Mathematics for Engineering](https://computer-science-practice.github.io/matematicas/en/) | Complete: 12 topics with notes, exercises with graphs and a calculator, an exam for each topic, a final exam and resources | [matematicas](https://github.com/computer-science-practice/matematicas) |
+| [Business and Organisations](https://computer-science-practice.github.io/organizaciones/en/) | Complete: 13 topics with notes, exercises and an exam for each topic, a final exam and resources | [organizaciones](https://github.com/computer-science-practice/organizaciones) |
 
 When a subject is complete, each topic has notes with original examples and a card for each concept, a summary for revision,
 exercises at several levels with hints, instant checking and explained solutions, and a topic exam.

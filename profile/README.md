@@ -15,13 +15,17 @@ españolas. En español y en inglés.
 | [Lógica](https://computer-science-practice.github.io/logica/) | Completa: 11 temas con teoría, ejercicios y examen de cada tema, y examen final | [logica](https://github.com/computer-science-practice/logica) |
 | [Matemáticas para la Ingeniería](https://computer-science-practice.github.io/matematicas/) | Completa: 12 temas con teoría, ejercicios con gráficas y calculadora, examen de cada tema, examen final y recursos | [matematicas](https://github.com/computer-science-practice/matematicas) |
 | [Empresas y Organizaciones](https://computer-science-practice.github.io/organizaciones/) | Completa: 13 temas con teoría, ejercicios y examen de cada tema, examen final y recursos | [organizaciones](https://github.com/computer-science-practice/organizaciones) |
+| [Grafos y Complejidad](https://computer-science-practice.github.io/grafos/) | Completa: 11 temas con teoría, ejercicios con grafos dibujados y examen de cada tema, examen final y recursos | [grafos](https://github.com/computer-science-practice/grafos) |
 
 Cuando una asignatura está completa, cada tema tiene:
 
 - **Temario** con ejemplos propios y fichas de cada concepto.
 - **Resumen** para repasar.
 - **Ejercicios** de varios niveles, con pistas, corrección al momento y explicación de la solución.
-- **Examen** del tema y, al final de la asignatura, un examen con los temas que elijas.
+- **Examen** del tema.
+
+Y cada asignatura tiene una **práctica rápida**, con ejercicios al azar de uno en uno, y un **examen
+final** con los temas que elijas.
 
 ## Cómo está organizado
 
@@ -57,10 +61,12 @@ English.
 | [Logic](https://computer-science-practice.github.io/logica/en/) | Complete: 11 topics with notes, exercises and an exam for each topic, plus a final exam | [logica](https://github.com/computer-science-practice/logica) |
 | [Mathematics for Engineering](https://computer-science-practice.github.io/matematicas/en/) | Complete: 12 topics with notes, exercises with graphs and a calculator, an exam for each topic, a final exam and resources | [matematicas](https://github.com/computer-science-practice/matematicas) |
 | [Business and Organisations](https://computer-science-practice.github.io/organizaciones/en/) | Complete: 13 topics with notes, exercises and an exam for each topic, a final exam and resources | [organizaciones](https://github.com/computer-science-practice/organizaciones) |
+| [Graphs and Complexity](https://computer-science-practice.github.io/grafos/en/) | Complete: 11 topics with notes, exercises with drawn graphs and an exam for each topic, a final exam and resources | [grafos](https://github.com/computer-science-practice/grafos) |
 
 When a subject is complete, each topic has notes with original examples and a card for each concept, a summary for revision,
 exercises at several levels with hints, instant checking and explained solutions, and a topic exam.
-Each subject ends with an exam on the topics you choose.
+Each subject also has quick practice, with random exercises one at a time, and a final exam on the
+topics you choose.
 
 ### How it is organised
 

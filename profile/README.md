@@ -16,6 +16,7 @@ españolas. En español y en inglés.
 | [Matemáticas para la Ingeniería](https://computer-science-practice.github.io/matematicas/) | Completa: 12 temas con teoría, ejercicios con gráficas y calculadora, examen de cada tema, examen final y recursos | [matematicas](https://github.com/computer-science-practice/matematicas) |
 | [Empresas y Organizaciones](https://computer-science-practice.github.io/organizaciones/) | Completa: 13 temas con teoría, ejercicios y examen de cada tema, examen final y recursos | [organizaciones](https://github.com/computer-science-practice/organizaciones) |
 | [Grafos y Complejidad](https://computer-science-practice.github.io/grafos/) | Completa: 11 temas con teoría, ejercicios con grafos dibujados y examen de cada tema, examen final y recursos | [grafos](https://github.com/computer-science-practice/grafos) |
+| [Álgebra](https://computer-science-practice.github.io/algebra/) | Completa: 13 temas con teoría, ejercicios con figuras y calculadora, examen de cada tema, examen final y recursos | [algebra](https://github.com/computer-science-practice/algebra) |
 
 Cuando una asignatura está completa, cada tema tiene:
 
@@ -62,6 +63,7 @@ English.
 | [Mathematics for Engineering](https://computer-science-practice.github.io/matematicas/en/) | Complete: 12 topics with notes, exercises with graphs and a calculator, an exam for each topic, a final exam and resources | [matematicas](https://github.com/computer-science-practice/matematicas) |
 | [Business and Organisations](https://computer-science-practice.github.io/organizaciones/en/) | Complete: 13 topics with notes, exercises and an exam for each topic, a final exam and resources | [organizaciones](https://github.com/computer-science-practice/organizaciones) |
 | [Graphs and Complexity](https://computer-science-practice.github.io/grafos/en/) | Complete: 11 topics with notes, exercises with drawn graphs and an exam for each topic, a final exam and resources | [grafos](https://github.com/computer-science-practice/grafos) |
+| [Algebra](https://computer-science-practice.github.io/algebra/en/) | Complete: 13 topics with notes, exercises with figures and a calculator, an exam for each topic, a final exam and resources | [algebra](https://github.com/computer-science-practice/algebra) |
 
 When a subject is complete, each topic has notes with original examples and a card for each concept, a summary for revision,
 exercises at several levels with hints, instant checking and explained solutions, and a topic exam.

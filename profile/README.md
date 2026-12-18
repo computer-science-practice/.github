@@ -19,6 +19,7 @@ españolas. En español y en inglés.
 | [Álgebra](https://computer-science-practice.github.io/algebra/) | Completa: 13 temas con teoría, ejercicios con figuras y calculadora, examen de cada tema, examen final y recursos | [algebra](https://github.com/computer-science-practice/algebra) |
 | [Fundamentos de la Programación](https://computer-science-practice.github.io/fundamentos-programacion/) | Completa: 15 temas con teoría, programas que se ejecutan en la página, ejercicios y examen de cada tema, examen final y recursos | [fundamentos-programacion](https://github.com/computer-science-practice/fundamentos-programacion) |
 | [Fundamentos de la Programación II](https://computer-science-practice.github.io/fundamentos-programacion-2/) | Completa: 11 temas con teoría, programas que se ejecutan en la página, ejercicios y examen de cada tema, examen final y recursos | [fundamentos-programacion-2](https://github.com/computer-science-practice/fundamentos-programacion-2) |
+| [Diseño de Bases de Datos](https://computer-science-practice.github.io/diseno-bases-datos/) | Completa: 14 temas con teoría y diagramas UML, ejercicios de construir diagramas, pasar a tablas, normalizar y escribir SQL que se ejecuta en la página, examen de cada tema, examen final y recursos | [diseno-bases-datos](https://github.com/computer-science-practice/diseno-bases-datos) |
 
 Cuando una asignatura está completa, cada tema tiene:
 
@@ -68,6 +69,7 @@ English.
 | [Algebra](https://computer-science-practice.github.io/algebra/en/) | Complete: 13 topics with notes, exercises with figures and a calculator, an exam for each topic, a final exam and resources | [algebra](https://github.com/computer-science-practice/algebra) |
 | [Programming Fundamentals](https://computer-science-practice.github.io/fundamentos-programacion/en/) | Complete: 15 topics with notes, programs that run on the page, exercises and an exam for each topic, a final exam and resources | [fundamentos-programacion](https://github.com/computer-science-practice/fundamentos-programacion) |
 | [Programming Fundamentals II](https://computer-science-practice.github.io/fundamentos-programacion-2/en/) | Complete: 11 topics with notes, programs that run on the page, exercises and an exam for each topic, a final exam and resources | [fundamentos-programacion-2](https://github.com/computer-science-practice/fundamentos-programacion-2) |
+| [Database Design](https://computer-science-practice.github.io/diseno-bases-datos/en/) | Complete: 14 topics with notes and UML diagrams, exercises on building diagrams, turning them into tables, normalising and writing SQL that runs on the page, an exam for each topic, a final exam and resources | [diseno-bases-datos](https://github.com/computer-science-practice/diseno-bases-datos) |
 
 When a subject is complete, each topic has notes with original examples and a card for each concept, a summary for revision,
 exercises at several levels with hints, instant checking and explained solutions, and a topic exam.

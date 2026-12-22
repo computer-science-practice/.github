@@ -22,6 +22,10 @@ españolas. En español y en inglés.
 | [Diseño de Bases de Datos](https://computer-science-practice.github.io/diseno-bases-datos/) | Completa: 14 temas con teoría y diagramas UML, ejercicios de construir diagramas, pasar a tablas, normalizar y escribir SQL que se ejecuta en la página, examen de cada tema, examen final y recursos | [diseno-bases-datos](https://github.com/computer-science-practice/diseno-bases-datos) |
 | [Diseño y Programación Orientada a Objetos](https://computer-science-practice.github.io/programacion-orientada-objetos/) | Completa: 15 temas con teoría y diagramas UML, ejercicios con programas de Java y examen de cada tema, examen final, cuatro proyectos para descargar y completar, y recursos | [programacion-orientada-objetos](https://github.com/computer-science-practice/programacion-orientada-objetos) |
 
+**Lo que no se incluye:** las asignaturas de inglés. Lo que más importa en ellas (escribir, hablar y
+escuchar) no se puede corregir al momento, así que el material no tendría la calidad del resto. Para
+practicar inglés hay muy buenos recursos libres, con audio y corrección de personas.
+
 Cuando una asignatura está completa, cada tema tiene:
 
 - **Temario** con ejemplos propios y fichas de cada concepto.
@@ -72,6 +76,10 @@ English.
 | [Programming Fundamentals II](https://computer-science-practice.github.io/fundamentos-programacion-2/en/) | Complete: 11 topics with notes, programs that run on the page, exercises and an exam for each topic, a final exam and resources | [fundamentos-programacion-2](https://github.com/computer-science-practice/fundamentos-programacion-2) |
 | [Database Design](https://computer-science-practice.github.io/diseno-bases-datos/en/) | Complete: 14 topics with notes and UML diagrams, exercises on building diagrams, turning them into tables, normalising and writing SQL that runs on the page, an exam for each topic, a final exam and resources | [diseno-bases-datos](https://github.com/computer-science-practice/diseno-bases-datos) |
 | [Object-Oriented Design and Programming](https://computer-science-practice.github.io/programacion-orientada-objetos/en/) | Complete: 15 topics with notes and UML diagrams, exercises with Java programs and an exam for each topic, a final exam, four projects to download and complete, and resources | [programacion-orientada-objetos](https://github.com/computer-science-practice/programacion-orientada-objetos) |
+
+**Not included:** the English language subjects. What matters most in them (writing, speaking and
+listening) cannot be checked instantly, so the material would not match the quality of the rest. There
+are very good free resources for practising English, with audio and feedback from people.
 
 When a subject is complete, each topic has notes with original examples and a card for each concept, a summary for revision,
 exercises at several levels with hints, instant checking and explained solutions, and a topic exam.

@@ -29,6 +29,7 @@ españolas. En español y en inglés.
 | [Redes de Computadores](https://computer-science-practice.github.io/redes-computadores/) | Completa: 22 temas con teoría y figuras de redes, mensajes y cabeceras, ejercicios casi todos de tipo test con cálculos y programas de Java, examen de cada tema, examen final y recursos | [redes-computadores](https://github.com/computer-science-practice/redes-computadores) |
 | [Seguridad en Redes](https://computer-science-practice.github.io/seguridad-redes/) | Completa: 18 temas con teoría y figuras, ejercicios sobre reglas de cortafuegos y de Suricata, registros, configuraciones y casos, examen de cada tema, examen final y recursos | [seguridad-redes](https://github.com/computer-science-practice/seguridad-redes) |
 | [Creación de Empresas](https://computer-science-practice.github.io/creacion-empresas/) | Completa: 15 temas con teoría y figuras de lienzos, embudos y gráficas, ejercicios sobre casos y cálculos de costes, tesorería y financiación, examen de cada tema, examen final y recursos | [creacion-empresas](https://github.com/computer-science-practice/creacion-empresas) |
+| [Comunicación Profesional](https://computer-science-practice.github.io/comunicacion-profesional/) | Completa: 21 temas con teoría y textos antes y después de corregirlos, ejercicios que se corrigen al momento y otros para escribir, plantillas de documentos y recursos | [comunicacion-profesional](https://github.com/computer-science-practice/comunicacion-profesional) |
 
 **Lo que no se incluye:** las asignaturas de inglés. Lo que más importa en ellas (escribir, hablar y
 escuchar) no se puede corregir al momento, así que el material no tendría la calidad del resto. Para
@@ -42,7 +43,8 @@ Cuando una asignatura está completa, cada tema tiene:
 - **Examen** del tema.
 
 Y cada asignatura tiene una **práctica rápida**, con ejercicios al azar de uno en uno, y un **examen
-final** con los temas que elijas.
+final** con los temas que elijas. Comunicación Profesional no lleva exámenes: escribir no se examina con
+preguntas de test.
 
 ## Cómo está organizado
 
@@ -92,6 +94,7 @@ English.
 | [Computer Networks](https://computer-science-practice.github.io/redes-computadores/en/) | Complete: 22 topics with notes and figures of networks, messages and headers, mostly multiple-choice exercises with calculations and Java programs, an exam for each topic, a final exam and resources | [redes-computadores](https://github.com/computer-science-practice/redes-computadores) |
 | [Network Security](https://computer-science-practice.github.io/seguridad-redes/en/) | Complete: 18 topics with notes and figures, exercises on firewall and Suricata rules, logs, configurations and cases, an exam for each topic, a final exam and resources | [seguridad-redes](https://github.com/computer-science-practice/seguridad-redes) |
 | [Entrepreneurship](https://computer-science-practice.github.io/creacion-empresas/en/) | Complete: 15 topics with notes and figures of canvases, funnels and graphs, exercises on cases and on calculating costs, cash flow and funding, an exam for each topic, a final exam and resources | [creacion-empresas](https://github.com/computer-science-practice/creacion-empresas) |
+| [Professional Communication](https://computer-science-practice.github.io/comunicacion-profesional/en/) | Complete: 21 topics on writing in Spanish at work, with texts before and after correcting them, exercises that are checked instantly and others for writing, document templates and resources | [comunicacion-profesional](https://github.com/computer-science-practice/comunicacion-profesional) |
 
 **Not included:** the English language subjects. What matters most in them (writing, speaking and
 listening) cannot be checked instantly, so the material would not match the quality of the rest. There
@@ -100,7 +103,8 @@ are very good free resources for practising English, with audio and feedback fro
 When a subject is complete, each topic has notes with original examples and a card for each concept, a summary for revision,
 exercises at several levels with hints, instant checking and explained solutions, and a topic exam.
 Each subject also has quick practice, with random exercises one at a time, and a final exam on the
-topics you choose.
+topics you choose. Professional Communication has no exams: writing cannot be examined with multiple-choice
+questions.
 
 ### How it is organised
 
